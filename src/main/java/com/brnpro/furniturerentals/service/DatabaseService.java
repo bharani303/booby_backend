@@ -1,4 +1,7 @@
-package com.gmail.merikbest2015.ecommerce.service;
+/*
+ * Developed by brnpro
+ */
+package com.brnpro.furniturerentals.service;
 
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;

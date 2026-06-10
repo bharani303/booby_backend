@@ -8,11 +8,11 @@
         <version>2.3.6.RELEASE</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
-    <groupId>com.gmail.merikbest2015</groupId>
-    <artifactId>ecommerce</artifactId>
+    <groupId>com.brnpro</groupId>
+    <artifactId>furniturerentals</artifactId>
     <version>0.0.1-SNAPSHOT</version>
-    <name>ecommerce</name>
-    <description>Ecommerce</description>
+    <name>furniturerentals</name>
+    <description>Homie Furniture Rentals Backend - Developed by brnpro</description>
 
     <properties>
         <java.version>1.8</java.version>
