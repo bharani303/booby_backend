@@ -1,7 +1,7 @@
 # Multi-stage build for Spring Boot Maven application
 
 # Stage 1: Build the application
-FROM maven:3.8.5-openjdk-17 AS build
+FROM maven:3.8.5-eclipse-temurin-17 AS build
 WORKDIR /app
 
 # Copy the pom.xml and fetch dependencies (to optimize Docker build caching)
@@ -13,7 +13,7 @@ COPY src ./src
 RUN mvn clean package -DskipTests -B
 
 # Stage 2: Create the production image
-FROM openjdk:17-jdk-slim
+FROM eclipse-temurin:17-jre-jammy
 WORKDIR /app
 
 # Copy the jar from the build stage
